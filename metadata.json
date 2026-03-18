@@ -1,0 +1,7 @@
+{
+  "name": "VSTEP Master - English Proficiency Platform",
+  "description": "A comprehensive VSTEP English learning platform featuring vocabulary mastery, structured practice for Listening, Reading, and Writing, and AI-powered essay evaluation using Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
